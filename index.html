@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Lotvue — ADU Feasibility Report</title>
+  <meta name="description" content="A polished static prototype for Lotvue, an address-specific ADU feasibility report product." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <nav><div class="brand"><span class="mark">LV</span> Lotvue</div><div class="links"><a href="docs/PRD.md">PRD</a><a href="docs/GTM.md">GTM</a><a href="research/notes.md">Research</a></div></nav>
+    <section class="hero-grid">
+      <div>
+        <p class="eyebrow">ADU feasibility in minutes</p>
+        <h1>Before you spend $5K on an architect, find out if your lot can actually hold a backyard home.</h1>
+        <p class="lede">Lotvue turns an address into a homeowner-readable ADU feasibility report: zoning rules, setbacks, buildable envelope, cost range, rental upside, and next steps.</p>
+        <div class="cta-row"><a class="button" href="#sample-report">View sample report</a><a class="button ghost" href="docs/OFFICE_HOURS.md">Read diagnostic</a></div>
+        <div class="signal-row"><span>Opportunity 9/10</span><span>Problem 8/10</span><span>GTM 9/10</span></div>
+      </div>
+      <div class="report-card">
+        <div class="card-top"><span>Sample address</span><strong>1842 Arroyo Lane, Pasadena CA</strong></div>
+        <div class="verdict green">Likely Buildable</div>
+        <div class="mini-map" aria-label="Lot visual mockup">
+          <div class="lot"><div class="house">Main house</div><div class="adu">Detached ADU<br>640 sq ft</div><div class="setback s1">4' side</div><div class="setback s2">10' rear</div></div>
+        </div>
+        <dl class="facts"><div><dt>Max size</dt><dd>800 sq ft</dd></div><div><dt>Est. cost</dt><dd>$185K–$240K</dd></div><div><dt>Rent range</dt><dd>$2.2K–$2.8K/mo</dd></div><div><dt>Confidence</dt><dd>82%</dd></div></dl>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <section class="section metrics">
+      <div><strong>12.1K</strong><span>“ADU construction cost” volume</span></div>
+      <div><strong>+10,900%</strong><span>keyword growth signal</span></div>
+      <div><strong>201K</strong><span>“Accessory dwelling unit” volume</span></div>
+      <div><strong>$149</strong><span>target frontend report price</span></div>
+    </section>
+
+    <section class="section split">
+      <div>
+        <p class="eyebrow">The painful status quo</p>
+        <h2>Homeowners are making a six-figure decision with a maybe.</h2>
+        <p>Municipal zoning docs are built for professionals. Homeowners bounce between parcel maps, forums, contractors, architects, and city PDFs before learning if an ADU is even plausible.</p>
+      </div>
+      <div class="pain-list">
+        <div><b>$5K</b><span>Typical professional feasibility opinion before design work</span></div>
+        <div><b>Weeks</b><span>Research time lost to legalistic zoning language</span></div>
+        <div><b>$100K+</b><span>Construction decision blocked by unclear eligibility</span></div>
+      </div>
+    </section>
+
+    <section id="sample-report" class="section dashboard">
+      <div class="section-head"><p class="eyebrow">Sample dashboard</p><h2>Everything a homeowner needs to decide the next step.</h2></div>
+      <div class="dash-grid">
+        <article class="panel wide"><h3>Eligibility matrix</h3><table><tr><th>ADU type</th><th>Status</th><th>Constraint</th><th>Next step</th></tr><tr><td>Detached ADU</td><td class="ok">Likely</td><td>Rear setback and lot coverage pass</td><td>Confirm utility route</td></tr><tr><td>Garage conversion</td><td class="warn">Possible</td><td>Parking replacement not required, fire separation review</td><td>Measure existing slab</td></tr><tr><td>Junior ADU</td><td class="ok">Likely</td><td>Internal conversion allowed</td><td>Check owner-occupancy rule</td></tr></table></article>
+        <article class="panel"><h3>Cost model</h3><div class="bar"><span style="width:76%"></span></div><p><b>$185K–$240K</b> detached build estimate including 12% contingency.</p></article>
+        <article class="panel"><h3>Rental upside</h3><p class="big">$2,500/mo</p><p>Comparable small backyard units in the local market cluster between $2.2K and $2.8K.</p></article>
+        <article class="panel"><h3>Review flags</h3><ul><li>Verify easements</li><li>Confirm fire access</li><li>Manual reviewer required for hillside overlay</li></ul></article>
+        <article class="panel"><h3>Lead opt-in</h3><p>“Yes, introduce me to vetted ADU design-build firms if my report is buildable.”</p><button id="leadBtn">Toggle opt-in</button><p id="leadState" class="state">Not opted in</p></article>
+      </div>
+    </section>
+
+    <section class="section workflow">
+      <div class="section-head"><p class="eyebrow">Key workflow</p><h2>Address → parcel → rules → report → next step.</h2></div>
+      <ol class="steps"><li><b>Enter address</b><span>Gate by supported city and parcel availability.</span></li><li><b>Calculate constraints</b><span>Setbacks, lot coverage, ADU type eligibility, overlays.</span></li><li><b>Human review</b><span>Confidence score decides automated release vs expert review.</span></li><li><b>Deliver report</b><span>Readable verdict, map, cost/rent range, source citations.</span></li><li><b>Monetize next step</b><span>Planner add-on, tracker subscription, contractor opt-in.</span></li></ol>
+    </section>
+
+    <section class="section pricing">
+      <div class="price-card"><span>Lead magnet</span><h3>Feasibility quiz</h3><p class="price">Free</p><p>Basic screening and city coverage check.</p></div>
+      <div class="price-card featured"><span>Frontend</span><h3>Address report</h3><p class="price">$149</p><p>Full property-specific ADU feasibility report.</p></div>
+      <div class="price-card"><span>Continuity</span><h3>Project tracker</h3><p class="price">$20/mo</p><p>Zoning alerts and build milestone checklist.</p></div>
+      <div class="price-card"><span>Partner</span><h3>Contractor lead</h3><p class="price">$50</p><p>Opt-in buildable homeowner introductions.</p></div>
+    </section>
+  </main>
+
+  <footer><p>Public build-plan prototype. Not legal, zoning, permitting, or construction advice.</p><p><a href="docs/CEO_REVIEW.md">CEO Review</a> · <a href="docs/ARCHITECTURE.md">Architecture</a> · <a href="docs/RISKS.md">Risks</a></p></footer>
+  <script src="script.js"></script>
+</body>
+</html>

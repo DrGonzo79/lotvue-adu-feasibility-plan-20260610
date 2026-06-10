@@ -1,0 +1,12 @@
+# OS/editor
+.DS_Store
+.idea/
+.vscode/
+
+# local env
+.env
+.env.*
+node_modules/
+
+# generated/private
+*.log
